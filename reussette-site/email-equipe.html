@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Aperçu · E-mail reçu par l'équipe · Reussette</title>
+  <link rel="icon" href="assets/img/badge.png">
+  <style>
+    body { margin: 0; background: #E9E6E1; font-family: Arial, Helvetica, sans-serif; }
+    .preview-bar { position: sticky; top: 0; z-index: 2; background: #1D1E1B; color: #fff; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; font-size: 13px; }
+    .preview-bar b { color: #F7EFAE; }
+    .preview-bar .grow { flex: 1 1 260px; }
+    .preview-bar button, .preview-bar a { background: #F0D1DB; color: #1D1E1B; border: 0; padding: 7px 12px; font: 700 12px Arial; text-transform: uppercase; cursor: pointer; text-decoration: none; }
+    .preview-bar [aria-pressed="true"], .preview-bar [aria-current="page"] { background: #F7EFAE; }
+    .inbox { max-width: 680px; margin: 24px auto 8px; padding: 0 12px; font-size: 13px; color: #444; }
+    .inbox p { margin: 2px 0; }
+    .frame { margin: 0 auto 60px; transition: max-width .35s; max-width: 680px; }
+    .frame.mobile { max-width: 380px; }
+    @media only screen and (max-width: 620px) { .col { display: block !important; width: 100% !important; } .px { padding-left: 20px !important; padding-right: 20px !important; } .btn { display: block !important; margin: 0 0 10px !important; } }
+    .frame.mobile .col { display: block !important; width: 100% !important; }
+    .frame.mobile .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .frame.mobile .btn { display: block !important; margin: 0 0 10px !important; }
+  </style>
+</head>
+<body>
+  <div class="preview-bar" role="region" aria-label="Barre d'aperçu (hors e-mail)">
+    <span class="grow"><b>Aperçu démo</b> · e-mail reçu par l'équipe Reussette à chaque demande de devis</span>
+    <a href="email-devis.html">E-mail client</a>
+    <a href="email-equipe.html" aria-current="page">E-mail équipe</a>
+    <button type="button" id="v-desk" aria-pressed="true">Ordinateur</button>
+    <button type="button" id="v-mob" aria-pressed="false">Mobile</button>
+    <a href="contact.html">Revenir au site</a>
+  </div>
+  <div class="inbox">
+    <p><b>De :</b> Site Reussette &lt;no-reply@reussette.example&gt; · <b>Répondre à :</b> <span data-f="email">lea.martin@exemple.fr</span></p>
+    <p><b>À :</b> devis@reussette.example</p>
+    <p><b>Objet :</b> [Devis <span data-f="ref">DEV-2026-4821</span>] <span data-f="type">Événement de marque / soirée</span> · <span data-f="participants">80</span> convives · <span data-f="dateShort">12/03/2027</span></p>
+  </div>
+
+  <div class="frame" id="frame">
+  <!-- ===================== DÉBUT DE L'E-MAIL ===================== -->
+  <div style="display:none;max-height:0;overflow:hidden;">Nouvelle demande à rappeler avant le <span data-f="slaShort">jeudi</span>. <span data-f="prenom">Léa</span> <span data-f="nom">Martin</span>, <span data-f="societe">Maison Lumen</span>.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#E9E6E1;">
+    <tr><td align="center" style="padding:0 12px;">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;">
+        <!-- En-tête -->
+        <tr><td style="background:#1D1E1B;padding:18px 30px;" class="px">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td><img src="assets/img/logo-pink.png" width="110" alt="Reussette" style="display:block;width:110px;height:auto;border:0;"></td>
+            <td align="right" style="font:700 11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#F7EFAE;">Nouvelle demande<br>de devis</td>
+          </tr></table>
+        </td></tr>
+        <!-- Délai -->
+        <tr><td style="background:#FAF4C0;padding:14px 30px;font:14px/1.5 Arial,sans-serif;color:#1D1E1B;" class="px">
+          ⏱ <b>À rappeler avant le <span data-f="sla">jeudi 3 décembre</span></b> (engagement 48 h ouvrées) · Événement dans <b data-f="days">101 jours</b>
+        </td></tr>
+        <!-- Client -->
+        <tr><td style="padding:26px 30px 6px;" class="px">
+          <p style="margin:0 0 4px;font:700 11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#26345F;">Réf. <span data-f="ref">DEV-2026-4821</span> · reçue le <span data-f="sentTxt">1er décembre à 15:42</span></p>
+          <h1 style="margin:0 0 4px;font:700 24px/1.25 Arial,sans-serif;color:#1D1E1B;"><span data-f="prenom">Léa</span> <span data-f="nom">Martin</span></h1>
+          <p style="margin:0 0 18px;font:15px/1.5 Arial,sans-serif;color:#444;"><span data-f="poste">Cheffe de projet événementiel</span> · <b data-f="societe">Maison Lumen</b></p>
+          <a class="btn" href="tel:+33612345678" data-href="tel" style="display:inline-block;margin:0 8px 10px 0;padding:12px 18px;background:#1D1E1B;color:#F7EFAE;font:700 13px Arial,sans-serif;text-decoration:none;">📞 <span data-f="tel">06 12 34 56 78</span></a>
+          <a class="btn" href="mailto:lea.martin@exemple.fr" data-href="mailto" style="display:inline-block;margin:0 8px 10px 0;padding:12px 18px;background:#F0D1DB;color:#1D1E1B;font:700 13px Arial,sans-serif;text-decoration:none;">✉ Répondre par e-mail</a>
+          <p style="margin:4px 0 0;font:13px/1.5 Arial,sans-serif;color:#6B6B6B;">Préférence de rappel : <b style="color:#1D1E1B;" data-f="rappel">L'après-midi (14h – 19h)</b> · Proposition souhaitée avant le <b style="color:#1D1E1B;" data-f="renduTxt">15 janvier</b></p>
+        </td></tr>
+        <!-- Demande -->
+        <tr><td style="padding:22px 30px 6px;" class="px">
+          <h2 style="margin:0 0 10px;font:700 14px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#1D1E1B;border-bottom:2px solid #1D1E1B;padding-bottom:6px;">La demande</h2>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font:14px/1.5 Arial,sans-serif;color:#1D1E1B;">
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;width:40%;">Prestation</td><td class="col" style="padding:6px 0;font-weight:700;" data-f="type">Événement de marque / soirée</td></tr>
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;border-top:1px solid #EEE;">Format</td><td class="col" style="padding:6px 0;font-weight:700;border-top:1px solid #EEE;" data-f="format">Cocktail dînatoire / finger food</td></tr>
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;border-top:1px solid #EEE;">Niveau de service</td><td class="col" style="padding:6px 0;font-weight:700;border-top:1px solid #EEE;" data-f="service">Livraison + personnel de service</td></tr>
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;border-top:1px solid #EEE;">Date</td><td class="col" style="padding:6px 0;font-weight:700;border-top:1px solid #EEE;"><span data-f="date">jeudi 12 mars 2027</span> · <span data-f="horaires">Cocktail / soirée</span></td></tr>
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;border-top:1px solid #EEE;">Convives</td><td class="col" style="padding:6px 0;font-weight:700;border-top:1px solid #EEE;" data-f="participants">80</td></tr>
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;border-top:1px solid #EEE;">Budget / pers.</td><td class="col" style="padding:6px 0;font-weight:700;border-top:1px solid #EEE;"><span data-f="budget">50 – 90 € HT</span> <span style="font-weight:400;color:#6B6B6B;" data-f="budgetTotal">(≈ 4 000 – 7 200 € HT hors boissons)</span></td></tr>
+            <tr><td class="col" style="padding:6px 0;color:#6B6B6B;border-top:1px solid #EEE;">Lieu</td><td class="col" style="padding:6px 0;font-weight:700;border-top:1px solid #EEE;" data-f="lieuTxt">Lieu trouvé · Paris 3e</td></tr>
+          </table>
+        </td></tr>
+        <!-- Points d'attention -->
+        <tr><td style="padding:18px 30px 6px;" class="px">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F0D1DB;"><tr><td style="padding:14px 16px;font:14px/1.55 Arial,sans-serif;color:#1D1E1B;">
+            <b style="display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px;">⚠ Régimes et allergies</b>
+            <span data-f="regimes">8 végétariens, 1 allergie aux fruits à coque</span>
+          </td></tr></table>
+        </td></tr>
+        <tr><td style="padding:14px 30px 6px;" class="px">
+          <b style="display:block;font:700 12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#1D1E1B;margin-bottom:6px;">Message du client</b>
+          <p style="margin:0;padding:12px 14px;background:#F6F6F6;border-left:3px solid #1D1E1B;font:14px/1.6 Arial,sans-serif;color:#1D1E1B;" data-f="message">Lancement d'une collection pour la presse et nos clients. Ambiance solaire, plutôt pièces végétales. Accès traiteur par la cour, montage possible à partir de 16 h.</p>
+        </td></tr>
+        <!-- Checklist -->
+        <tr><td style="padding:20px 30px 24px;" class="px">
+          <h2 style="margin:0 0 10px;font:700 14px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#1D1E1B;border-bottom:2px solid #1D1E1B;padding-bottom:6px;">À préparer pour l'appel</h2>
+          <p style="margin:0;font:14px/1.9 Arial,sans-serif;color:#1D1E1B;">☐ Vérifier les chef·fes disponibles à la date<br>☐ Accès, cuisine et horaires de montage du lieu<br>☐ Boissons, personnel et location à chiffrer<br>☐ Proposer une dégustation si besoin</p>
+        </td></tr>
+        <!-- Pied -->
+        <tr><td style="background:#1D1E1B;padding:18px 30px;font:12px/1.6 Arial,sans-serif;color:#CFCFCF;" class="px">
+          Source : formulaire de devis du site · page d'origine : <b style="color:#F7EFAE;" data-f="sourceTxt">Contact</b><br>
+          Consentement RGPD donné le <span data-f="sentTxt">1er décembre à 15:42</span>. Le client a reçu automatiquement l'e-mail de confirmation.
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+  <!-- ===================== FIN DE L'E-MAIL ===================== -->
+  </div>
+
+  <script>
+    // Démo : remplit l'e-mail avec la dernière demande envoyée depuis le formulaire (sinon, données d'exemple)
+    (function () {
+      var d = {}; try { d = JSON.parse(sessionStorage.getItem("devis") || "{}"); } catch (e) {}
+      var fr = function (dt, o) { return dt.toLocaleDateString("fr-FR", o); };
+      var sent = d.sent ? new Date(d.sent) : new Date();
+      // Délai : 2 jours ouvrés après la réception
+      var sla = new Date(sent), n = 0; while (n < 2) { sla.setDate(sla.getDate() + 1); var w = sla.getDay(); if (w !== 0 && w !== 6) n++; }
+      var x = { sla: fr(sla, { weekday: "long", day: "numeric", month: "long" }), slaShort: fr(sla, { weekday: "long" }),
+                sentTxt: fr(sent, { day: "numeric", month: "long" }).replace(/^1 /, "1er ") + " à " + sent.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }) };
+      if (d.date) {
+        var dt = new Date(d.date + "T12:00");
+        x.date = fr(dt, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); x.dateShort = fr(dt, {});
+        x.days = Math.max(0, Math.round((dt - sent) / 864e5)) + " jours";
+      }
+      if (d.rendu) x.renduTxt = fr(new Date(d.rendu + "T12:00"), { day: "numeric", month: "long" });
+      if (d.lieu) x.lieuTxt = (d.lieu === "oui" ? "Lieu trouvé" : "Lieu à trouver") + (d.ville ? " · " + d.ville : "");
+      if (d.participants) {
+        var p = +d.participants, m = (d.budget || "").match(/(\d+)\D+(\d+)/), lo = (d.budget || "").match(/Moins de (\d+)/), hi = (d.budget || "").match(/Plus de (\d+)/);
+        var f = function (v) { return Math.round(v / 100) * 100 + ""; };
+        x.budgetTotal = m ? "(≈ " + f(p * m[1]).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " – " + f(p * m[2]).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " € HT hors boissons)"
+                      : lo ? "(< " + f(p * lo[1]) + " € HT)" : hi ? "(> " + f(p * hi[1]) + " € HT)" : "";
+      }
+      if (d.prenom !== undefined) {
+        ["societe", "poste", "tel", "rappel", "renduTxt"].forEach(function (k) { if (!d[k] && !x[k]) x[k] = "non précisé"; });
+        if (!d.regimes) x.regimes = "Aucun précisé"; if (!d.message) x.message = "Pas de message.";
+        x.sourceTxt = d.source ? "Offre « " + d.source + " » (devis pré-rempli)" : "Contact";
+      }
+      var all = Object.assign({}, d, x);
+      document.querySelectorAll("[data-f]").forEach(function (el) { var k = el.getAttribute("data-f"); if (all[k]) el.textContent = all[k]; });
+      if (d.tel) document.querySelector('[data-href="tel"]').href = "tel:" + d.tel.replace(/\s/g, "");
+      else if (d.prenom !== undefined) document.querySelector('[data-href="tel"]').style.display = "none";
+      if (d.email) document.querySelector('[data-href="mailto"]').href = "mailto:" + d.email + "?subject=Votre demande de devis " + (d.ref || "");
+      var fr2 = document.getElementById("frame"), a = document.getElementById("v-desk"), b = document.getElementById("v-mob");
+      function set(m2) { fr2.classList.toggle("mobile", m2); a.setAttribute("aria-pressed", !m2); b.setAttribute("aria-pressed", m2); }
+      a.onclick = function () { set(false); }; b.onclick = function () { set(true); };
+    })();
+  </script>
+</body>
+</html>

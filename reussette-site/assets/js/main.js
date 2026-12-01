@@ -2,6 +2,26 @@
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  document.documentElement.classList.add("js");
+
+  /* En-tête : ombre au défilement */
+  const hd = $(".site-header");
+  if (hd) { const f = () => hd.classList.toggle("is-scrolled", scrollY > 10); addEventListener("scroll", f, { passive: true }); f(); }
+
+  /* Apparition progressive au défilement */
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!still && "IntersectionObserver" in window) {
+    const TXT = ".section h2, .section .subtitle, .section .text-sm, .pink-card, .cat-text, .proj-cards li, .orient li, .insights > div, .vs__col, .bp-why, .kpi, .cmp, .facts, .proj-cta, .testi, .discover__card, .moyens__right, .acc-pink, .list-acc, .logos, .person-card, .team figure, .download, .need";
+    const IMG = ".trio, .collage3, .overlap, .chefs, .photo-fill, .engage__visual, .moyens__left > img, .shot";
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+    const prep = (sel, cls) => $$(sel).forEach((el) => {
+      if (el.closest(".hero, .banner, .split, .real, .rv, .rv-img, form, .confirm")) return;
+      const sib = [...el.parentElement.children].filter((c) => c.matches(sel));
+      el.style.setProperty("--d", Math.min(sib.indexOf(el), 5) * 0.08 + "s");
+      el.classList.add(cls); io.observe(el);
+    });
+    prep(IMG, "rv-img"); prep(TXT, "rv");
+  }
 
   /* Menu mobile */
   const burger = $(".burger"), nav = $("#nav");
@@ -131,6 +151,12 @@
     devis.addEventListener("submit", (e) => {
       e.preventDefault();
       const bad = checkAll(devis); summary(devis, bad); if (bad.length) return;
+      // Démo : on garde la demande pour l'aperçu de l'e-mail de confirmation
+      const data = {}; new FormData(devis).forEach((v, k) => { data[k] = v; });
+      $$("select", devis).forEach((s) => { if (s.value) data[s.name] = s.options[s.selectedIndex].text; });
+      data.sent = new Date().toISOString(); data.source = new URLSearchParams(location.search).get("offre") || "";
+      data.ref = "DEV-" + new Date().getFullYear() + "-" + String(Math.floor(1000 + Math.random() * 9000));
+      try { sessionStorage.setItem("devis", JSON.stringify(data)); } catch (err) {}
       devis.hidden = true; const ok = $("#devis-ok"); $("#ok-name").textContent = $("#prenom").value.trim(); ok.hidden = false; ok.focus();
       ok.scrollIntoView({ block: "center" });
     });
@@ -172,4 +198,11 @@
     f.hidden = true; const ok = $("#" + f.dataset.simple); ok.hidden = false; ok.focus();
   }));
   const demoBtn = $("#demo-err"); if (demoBtn) demoBtn.addEventListener("click", () => { const i = $("#demo-email"); i.value = "tristan@"; check(i); i.focus(); });
+})();
+
+/* Bonnes pratiques : bascule e-mail client / équipe */
+(function () {
+  const f = document.getElementById("mail-frame"); if (!f) return;
+  const bs = document.querySelectorAll(".email-tabs button");
+  bs.forEach((b) => b.addEventListener("click", () => { bs.forEach((x) => x.setAttribute("aria-pressed", x === b)); f.src = b.dataset.mail; }));
 })();

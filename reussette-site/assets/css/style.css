@@ -494,3 +494,96 @@ select.input { appearance: none; background: url("data:image/svg+xml,%3Csvg xmln
 .cmp tbody th { font-weight: 600; }
 .cmp .ko { background: #f6f6f6; color: #8a1f1f; }
 .cmp .ok { background: #fbeef3; font-weight: 600; }
+
+/* ===== Transitions & animations ===== */
+:root { --ease: cubic-bezier(.2, .7, .2, 1); }
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: vt-out .25s ease both; }
+::view-transition-new(root) { animation: vt-in .35s var(--ease) both; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(8px); } }
+.site-header { transition: box-shadow .3s; }
+.site-header.is-scrolled { box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+/* Apparition au défilement (activée seulement si JS) */
+.js .rv { opacity: 0; translate: 0 28px; transition: opacity .8s var(--ease), translate .8s var(--ease); transition-delay: var(--d, 0s); }
+.js .rv.in { opacity: 1; translate: 0 0; }
+.js .rv-img { clip-path: inset(0 0 100% 0); transition: clip-path 1s var(--ease); transition-delay: var(--d, 0s); }
+.js .rv-img.in { clip-path: inset(0 0 0 0); }
+/* Héro */
+.hero > img { animation: hero-zoom 1.6s var(--ease) both; }
+.hero__logo { animation: up .9s .2s var(--ease) both; }
+.hero h1 { animation: up .9s .4s var(--ease) both; }
+.hero__down { animation: fade 1s .8s both; }
+.chevron svg { animation: nudge 2.4s 1.8s ease-in-out infinite; }
+@keyframes hero-zoom { from { transform: scale(1.06); } }
+@keyframes up { from { opacity: 0; translate: 0 24px; } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes nudge { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 0 6px; } 90% { translate: 0 0; } }
+/* Survols */
+.trio, .proj-cards a, .chefs, .collage3, .overlap, .cat-row .trio { overflow: hidden; }
+.trio img, .proj-cards img, .chefs img, .collage3 img, .photo-fill { transition: transform .8s var(--ease), opacity .3s; }
+.trio img:hover, .proj-cards a:hover img, .chefs img:hover, .collage3 img:hover { transform: scale(1.04); }
+.pink-card { transition: transform .35s var(--ease), box-shadow .35s; }
+.pink-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.08); }
+.btn-pink, .btn-yellow, .btn-contact, .cta-box { transition: background .2s, transform .2s var(--ease), box-shadow .2s; }
+.btn-pink:hover, .btn-yellow:hover, .cta-box:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0,0,0,.12); }
+.btn-pink:active, .btn-yellow:active, .cta-box:active { transform: none; }
+.link-arrow::after { transition: transform .25s var(--ease); }
+.nav ul a { transition: border-color .25s; }
+/* Nos offres : les sous-choix glissent */
+.side.is-open .sub { animation: sub-in .5s var(--ease) both; }
+.side.is-open .sub + .sub { animation-delay: .08s; }
+@keyframes sub-in { from { opacity: 0; translate: 0 18px; } }
+/* Réalisations : la carte glisse */
+.stage__card { translate: 32px 0; opacity: 0; transition: translate .6s .1s var(--ease), opacity .5s .1s; }
+.stage.is-active .stage__card { translate: 0 0; opacity: 1; }
+.stage > img { transition: transform 1.2s var(--ease); transform: scale(1.04); }
+.stage.is-active > img { transform: scale(1); }
+.tile img { transition: transform .8s var(--ease); }
+.tile:hover img, .tile.is-active img { transform: scale(1.05); }
+/* Accordéons */
+details[open] > p { animation: acc .35s var(--ease); }
+@keyframes acc { from { opacity: 0; translate: 0 -6px; } }
+/* Formulaires : confirmation */
+.confirm:not([hidden]) { animation: up .6s var(--ease) both; }
+.confirm .tick { animation: pop .5s .2s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes pop { from { transform: scale(.4); opacity: 0; } }
+.to-top { transition: opacity .3s, translate .3s var(--ease); }
+@media (prefers-reduced-motion: reduce) {
+  .js .rv, .js .rv-img { opacity: 1; translate: none; clip-path: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  .stage__card { translate: none; opacity: 1; }
+}
+.email-demo { margin-top: 22px; background: #E9E6E1; padding: 10px; border: 1px solid rgba(0,0,0,.12); }
+.email-demo iframe { display: block; width: 100%; height: 820px; border: 0; background: #E9E6E1; }
+.hint { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+/* ===== Page avis : rythme vertical ===== */
+.avis-head { padding-bottom: 8px; }
+.avis-head h1 { margin-bottom: 18px; }
+.avis-head .quote { margin: 0 auto 8px; font-style: italic; }
+.avis-head p { line-height: 1.6; }
+.step-dots { margin: 26px 0 30px; }
+.avis-step:not([hidden]) { display: grid; gap: 20px; }
+.avis-step .group-title { margin: 14px 0 -4px; padding-top: 26px; border-top: 1px solid var(--line); font-weight: 600; }
+.avis-step .group-title:first-child, .avis-step .error-summary + .group-title { margin-top: 0; padding-top: 0; border-top: 0; }
+.avis-form fieldset { min-width: 0; }
+.avis-form fieldset > legend { margin-bottom: 10px; padding: 0; }
+.avis-form .rate { display: grid; gap: 4px; margin: 0 0 4px; }
+.avis-form .rate .grey-box { margin-top: 6px; }
+.avis-form .checks.col { gap: 12px; }
+.avis-form .grey-box { padding: 14px 16px 8px; }
+.avis-form .grey-box .lbl { display: block; margin-bottom: 6px; line-height: 1.45; }
+.avis-form .avis-rules { margin: 0 0 6px; }
+.avis-form .big-quote { margin: 18px 0 6px; }
+.avis-form .submit-row { margin-top: 8px; }
+@media (max-width: 600px) { .avis-rules::before, .avis-rules::after { flex-basis: 40px; } .avis-head h1 { font-size: 28px; } }
+.email-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.email-tabs button { padding: 10px 16px; border: 1.5px solid var(--ink); background: #fff; font: 700 12.5px var(--roboto); text-transform: uppercase; cursor: pointer; transition: background .2s; }
+.email-tabs button[aria-pressed="true"] { background: var(--ink); color: var(--cream); }
+.email-tabs + .email-demo { margin-top: 0; }
+.demo-mails { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.avis-step .group-title { border-top-color: #E3DCD8; }
+.avis-form .rate-txt { margin: 0; min-height: 0; }
+.avis-form .rate-txt:empty { display: none; }
+.avis-form .rate .stars { margin: 0; }
+.avis-form .rate + .rate { margin-top: -4px; }

@@ -59,6 +59,7 @@
             <tr><th scope="row">Contact depuis n'importe quelle page</th><td class="ko">Icône enveloppe sans libellé</td><td class="ok">Bouton dans l'en-tête + barre mobile</td></tr>
             <tr><th scope="row">Numéro de téléphone</th><td class="ko">Absent</td><td class="ok">Barre mobile, contact, pied de page, plaquette</td></tr>
             <tr><th scope="row">Plaquette d'offres</th><td class="ko">Absente</td><td class="ok">PDF A4 à imprimer, 1 clic depuis chaque page</td></tr>
+            <tr><th scope="row">Récapitulatif après une demande de devis</th><td class="ko">Aucun délai ni récapitulatif annoncé</td><td class="ok">E-mail client (récapitulatif, étapes) + e-mail équipe (échéance de rappel)</td></tr>
             <tr><th scope="row">Avis clients</th><td class="ko">Aucun</td><td class="ok">Formulaire anonyme + témoignages</td></tr>
           </tbody>
         </table></div>
@@ -67,7 +68,7 @@
           <div class="live"><h3>Ce que le site actuel fait bien, et que je garde</h3><ul><li>Une direction photo forte et un portfolio très fourni.</li><li>Un site léger : photos WebP, chargement différé.</li><li>Des textes alternatifs descriptifs, une version anglaise.</li></ul></div>
           <div class="after"><h3>Mon parti pris</h3><ul><li>Garder l'identité Reussette : logo, rose, crème, typographies affirmées.</li><li>Mettre l'image au service d'un parcours : chaque page répond à « et maintenant, je fais quoi ? ».</li></ul></div>
         </div>
-        <nav class="bp-toc" aria-label="Sommaire" style="margin-top:36px"><a href="#accueil">Une page d&#x27;accueil qui mène quelque part</a><a href="#parcours">Un parcours pour chaque profil</a><a href="#realisations">Montrer concrètement ce que Reussette a fait</a><a href="#contact">Un contact accessible en un geste</a><a href="#plaquette">Plaquette imprimable</a><a href="#avis">Avis clients</a><a href="#ajustements">Ajustements de la maquette</a><a href="#socle">Accessibilité &amp; performance</a></nav>
+        <nav class="bp-toc" aria-label="Sommaire" style="margin-top:36px"><a href="#accueil">Une page d&#x27;accueil qui mène quelque part</a><a href="#parcours">Un parcours pour chaque profil</a><a href="#realisations">Montrer concrètement ce que Reussette a fait</a><a href="#contact">Un contact accessible en un geste</a><a href="#plaquette">Plaquette imprimable</a><a href="#email">E-mail de confirmation</a><a href="#textes">Textes métier</a><a href="#avis">Avis clients</a><a href="#ajustements">Ajustements de la maquette</a><a href="#socle">Accessibilité &amp; performance</a></nav>
       </div>
     </section>
 
@@ -127,9 +128,34 @@
           <p style="margin-top:16px"><a class="link-arrow" href="assets/reussette-plaquette.pdf" download>Télécharger la plaquette</a></p>
         </article>
 
+        <article class="bp-item" id="email">
+          <p class="need">Besoin : Contact rapide</p>
+          <h2><span>06</span>Deux e-mails automatiques : le client rassuré, l'équipe prête à rappeler</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><ul><li>Avant l'envoi, rien n'annonce de délai de réponse ni de récapitulatif.</li><li>Le formulaire ne recueille que nom, e-mail et message : il n'y a rien à récapituler.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><ul><li>Dès l'envoi, le client reçoit un <b>e-mail aux couleurs de Reussette</b> avec un numéro de demande.</li><li>Il récapitule la demande (prestation, format, date, convives, budget HT, lieu, allergies) : une erreur se corrige en répondant à l'e-mail.</li><li>Il annonce les <b>3 prochaines étapes</b>, le délai (48 h ouvrées) et le nom, le téléphone et l'e-mail de l'interlocutrice.</li><li>Deux actions : télécharger la plaquette, voir les réalisations.</li><li>En parallèle, <b>l'équipe reçoit un e-mail de travail</b> : objet triable (référence, prestation, convives, date), échéance de rappel calculée (2 jours ouvrés), boutons Appeler / Répondre, budget total estimé, allergies mises en avant, check-list pour l'appel.</li></ul></div>
+          </div>
+          <div class="email-tabs" role="group" aria-label="Choisir l'e-mail à afficher">
+            <button type="button" aria-pressed="true" data-mail="email-devis.html">E-mail reçu par le client</button>
+            <button type="button" aria-pressed="false" data-mail="email-equipe.html">E-mail reçu par l'équipe</button>
+          </div>
+          <div class="email-demo">
+            <iframe id="mail-frame" src="email-devis.html" title="Aperçu des e-mails envoyés après une demande de devis" loading="lazy"></iframe>
+          </div>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul>
+            <li><b>Objet explicite et texte d'aperçu</b> : on comprend le message depuis la boîte de réception ; côté équipe, l'objet contient la référence pour trier et retrouver la demande.</li>
+            <li><b>Action en un geste</b> : « Répondre » écrit directement au client (champ Répondre à), le téléphone est cliquable.</li>
+            <li><b>Mise en page en tableaux, 600 px, styles en ligne</b> : compatible Gmail, Outlook et Apple Mail ; empilement des colonnes sur mobile.</li>
+            <li><b>Lisible sans images</b> : textes alternatifs, couleurs de fond sur les cellules, polices système.</li>
+            <li><b>RGPD</b> : finalité, durée de conservation et lien pour gérer ses données dans le pied de l'e-mail.</li>
+            <li>Remplissez le <a href="contact.html">formulaire de devis</a> : l'aperçu reprend vos réponses.</li>
+          </ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="email-devis.html" target="_blank" rel="noopener">Ouvrir l'e-mail client</a> &nbsp; <a class="link-arrow" href="email-equipe.html" target="_blank" rel="noopener">Ouvrir l'e-mail équipe</a></p>
+        </article>
+
         <article class="bp-item" id="avis">
           <p class="need">Besoin : Réalisations concrètes</p>
-          <h2><span>06</span>Donner la parole aux clients</h2>
+          <h2><span>07</span>Donner la parole aux clients</h2>
           <div class="vs">
             <div class="vs__col vs__now"><h3>Site actuel</h3><ul><li>Aucun témoignage, aucun moyen de laisser un avis.</li></ul></div>
             <div class="vs__col vs__new"><h3>Refonte</h3><figure class="shot"><img src="assets/img/maquette-avis.webp" alt="Formulaire d&#x27;avis de la refonte : notes par étoiles et commentaires" loading="lazy"><figcaption>Refonte · maquette Tristan Wenglarz</figcaption></figure><ul><li>Un onglet « Je donne mon avis » sur l'accueil et la page Contact.</li><li>Un formulaire anonyme en 2 étapes : notes par critère, puis participation facultative au tirage au sort.</li><li>Les témoignages sont publiés sur les pages projet.</li></ul></div>
@@ -137,8 +163,17 @@
           <p style="margin-top:16px"><a class="link-arrow" href="avis.html">Tester le formulaire d'avis</a></p>
         </article>
 
+        <article class="bp-item" id="textes">
+          <h2><span>08</span>Des textes au vocabulaire du métier</h2>
+          <p class="text-sm">Un acheteur de traiteur compare des devis : il cherche des formats, des quantités et des conditions, pas des superlatifs. J'ai relu tous les textes dans ce sens.</p>
+          <div class="compare" style="margin-top:18px">
+            <div class="before"><h3>Avant</h3><ul><li>« Nous sélectionnons soigneusement des ingrédients de première qualité… »</li><li>« Projets où Reussette a aidé à définir l'offre, concevoir une identité, savoir quels canaux utiliser… » (vocabulaire d'agence marketing)</li><li>Formulaire : « Type d'événement », « Budget estimé » global, « Nombre de participants »</li></ul></div>
+            <div class="after"><h3>Après</h3><ul><li>Les formats du marché : cocktail dînatoire, finger food, buffet, repas assis, plateaux repas, pause café, show cooking.</li><li>Le niveau de prestation : livraison seule, avec personnel (maîtres d'hôtel, serveurs) ou clé en main.</li><li>Budget <b>par personne HT</b>, hors boissons, personnel et location : la base de comparaison des devis traiteur.</li><li>Les 14 allergènes réglementaires (règlement INCO), les régimes (végétarien, vegan, sans gluten, halal sur demande), le délai de commande, le devis gratuit et sans engagement.</li></ul></div>
+          </div>
+        </article>
+
         <article class="bp-item" id="ajustements">
-          <h2><span>07</span>Ajustements de ma maquette à l'intégration</h2>
+          <h2><span>09</span>Ajustements de ma maquette à l'intégration</h2>
           <p class="text-sm">En codant, j'ai testé chaque écran au clavier et sur mobile, et j'ai corrigé ce qui ne tenait pas :</p>
           <ul class="ticks" style="margin-top:14px">
             <li><b>Survol seul</b> (Nos offres, Réalisations) : inaccessible au toucher et au clavier. Les panneaux sont devenus de vrais boutons et liens.</li>
@@ -157,11 +192,11 @@
         </article>
 
         <article class="bp-item" id="socle">
-          <h2><span>08</span>Accessibilité, mobile et performance</h2>
+          <h2><span>10</span>Accessibilité, mobile et performance</h2>
           <div class="kpis">
             <div class="kpi"><b>4185 Ko</b><span>pour toutes les photos du site (WebP, chargement différé)</span></div>
-            <div class="kpi"><b>9 Ko</b><span>de JavaScript maison, aucune librairie</span></div>
-            <div class="kpi"><b>37 Ko</b><span>de CSS, sans framework</span></div>
+            <div class="kpi"><b>11 Ko</b><span>de JavaScript maison, aucune librairie</span></div>
+            <div class="kpi"><b>43 Ko</b><span>de CSS, sans framework</span></div>
             <div class="kpi"><b>1</b><span>titre H1 et une description par page</span></div>
           </div>
           <ul class="ticks" style="margin-top:22px">

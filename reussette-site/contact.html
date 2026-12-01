@@ -45,7 +45,7 @@
           <h2>Prise de contact</h2>
           
           <div class="person-card">
-            <img src="assets/img/team-morgan.webp" alt="Portrait de Camille Laurent" loading="lazy">
+            <img src="assets/img/team-camille.webp" alt="Portrait de Camille Laurent" loading="lazy">
             <p class="info-line"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm8 4a3 3 0 100 6 3 3 0 000-6zm-5 11h10c0-2.2-2.2-3.5-5-3.5S7 15.8 7 18z"/></svg><span>Camille LAURENT</span></p>
             <p class="info-line"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z"/></svg><a href="tel:0123456789">01 23 45 67 89</a></p>
             <p class="info-line"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:bonjour@reussette.example">bonjour@reussette.example</a></p>
@@ -53,7 +53,7 @@
           </div>
           
           <div class="person-card">
-            <img src="assets/img/team-yasmine.webp" alt="Portrait de Inès Moreau" loading="lazy">
+            <img src="assets/img/team-ines.webp" alt="Portrait de Inès Moreau" loading="lazy">
             <p class="info-line"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm8 4a3 3 0 100 6 3 3 0 000-6zm-5 11h10c0-2.2-2.2-3.5-5-3.5S7 15.8 7 18z"/></svg><span>Inès MOREAU</span></p>
             <p class="info-line"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z"/></svg><a href="tel:0123456790">01 23 45 67 90</a></p>
             <p class="info-line"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:bonjour@reussette.example">bonjour@reussette.example</a></p>
@@ -71,22 +71,27 @@
 
             <h3 class="group-title">Votre événement</h3>
             <div class="grid2">
-              <div class="field"><label for="type">Type d'événement <span class="req">*</span></label>
-                <select class="input" id="type" name="type" required><option value="">Choisissez…</option><option value="catering">Catering / lunch boxes</option><option value="diners">Dîner privé</option><option value="evenements">Événement / soirée de marque</option><option value="buffet">Buffet / repas d'affaires</option><option value="autre">Autre</option></select><span class="error-msg"></span></div>
+              <div class="field"><label for="type">Type de prestation <span class="req">*</span></label>
+                <select class="input" id="type" name="type" required><option value="">Choisissez…</option><option value="catering">Catering d'entreprise / plateaux repas</option><option value="evenements">Événement de marque / soirée</option><option value="diners">Dîner privé</option><option value="seminaire">Séminaire / journée d'étude</option><option value="autre">Autre</option></select><span class="error-msg"></span></div>
+              <div class="field"><label for="format">Format de service <span class="req">*</span></label>
+                <select class="input" id="format" name="format" required><option value="">Choisissez…</option><option>Cocktail dînatoire / finger food</option><option>Buffet</option><option>Repas assis servi à l'assiette</option><option>Plateaux repas / lunch boxes</option><option>Petit-déjeuner / pause café</option><option>Je ne sais pas encore</option></select><span class="error-msg"></span></div>
+              <fieldset class="field" data-msg="Choisissez le niveau de prestation." style="border:0;padding:0;margin:0;grid-column:1/-1"><legend>Prestation souhaitée <span class="req">*</span></legend>
+                <div class="checks col" style="margin-top:8px"><label class="check"><input type="radio" name="service" id="service-liv" value="Livraison seule" required> Livraison seule (mise en place comprise)</label><label class="check"><input type="radio" name="service" value="Livraison + personnel de service"> Livraison + personnel de service (maîtres d'hôtel, serveurs)</label><label class="check"><input type="radio" name="service" value="Clé en main"> Clé en main (service, boissons, art de la table, scénographie)</label></div><span class="error-msg"></span></fieldset>
               <fieldset class="field" data-msg="Indiquez si vous avez déjà un lieu." style="border:0;padding:0;margin:0"><legend>Avez-vous déjà un lieu ? <span class="req">*</span></legend>
                 <div class="checks" style="margin-top:8px"><label class="check"><input type="radio" name="lieu" id="lieu-oui" value="oui" required> Oui</label><label class="check"><input type="radio" name="lieu" id="lieu-non" value="non"> Non, aidez-moi à en trouver un</label></div><span class="error-msg"></span></fieldset>
+              <div class="field"><label for="ville">Ville ou code postal du lieu <span class="opt">(facultatif)</span></label><input class="input" id="ville" name="ville" autocomplete="address-level2" placeholder="Ex. Paris 3e, 92100…"><span class="error-msg"></span></div>
             </div>
 
-            <h3 class="group-title">Organisation de l'événement</h3>
+            <h3 class="group-title">Organisation</h3>
             <div class="grid2">
               <div class="field"><label for="date">Date de l'événement <span class="req">*</span></label><input class="input" type="date" id="date" name="date" required data-future data-min-msg="Choisissez une date à venir."><span class="error-msg"></span></div>
-              <div class="field"><label for="horaires">Horaires <span class="req">*</span></label>
-                <select class="input" id="horaires" name="horaires" required><option value="">Choisissez…</option><option>Petit-déjeuner</option><option>Déjeuner</option><option>Après-midi</option><option>Cocktail / soirée</option><option>Dîner</option><option>Journée entière</option></select><span class="error-msg"></span></div>
-              <div class="field"><label for="budget">Budget estimé <span class="req">*</span></label>
-                <select class="input" id="budget" name="budget" required><option value="">Choisissez une fourchette…</option><option>Moins de 2 000 €</option><option>2 000 – 5 000 €</option><option>5 000 – 10 000 €</option><option>Plus de 10 000 €</option><option>Je ne sais pas encore</option></select><span class="error-msg"></span></div>
-              <div class="field"><label for="participants">Nombre de participants <span class="req">*</span></label><input class="input" type="number" id="participants" name="participants" min="2" inputmode="numeric" placeholder="Ex. 40" required data-min-msg="Au moins 2 participants."><span class="error-msg"></span></div>
+              <div class="field"><label for="horaires">Moment de la journée <span class="req">*</span></label>
+                <select class="input" id="horaires" name="horaires" required><option value="">Choisissez…</option><option>Petit-déjeuner</option><option>Déjeuner</option><option>Pause de l'après-midi</option><option>Cocktail / soirée</option><option>Dîner</option><option>Journée complète</option></select><span class="error-msg"></span></div>
+              <div class="field"><label for="participants">Nombre de convives <span class="req">*</span></label><input class="input" type="number" id="participants" name="participants" min="10" inputmode="numeric" placeholder="Ex. 40" required data-min-msg="Nos prestations démarrent à 10 convives."><span class="error-msg"></span></div>
+              <div class="field"><label for="budget">Budget par personne (HT) <span class="req">*</span></label>
+                <select class="input" id="budget" name="budget" required><option value="">Choisissez une fourchette…</option><option>Moins de 25 € HT</option><option>25 – 50 € HT</option><option>50 – 90 € HT</option><option>Plus de 90 € HT</option><option>Je ne sais pas encore</option></select><span class="hint">Hors boissons, personnel et location de matériel.</span><span class="error-msg"></span></div>
             </div>
-
+            <div class="field"><div class="textarea-box"><label class="lbl" for="regimes">Régimes alimentaires et allergies <span class="opt">(facultatif)</span></label><textarea id="regimes" name="regimes" maxlength="600" placeholder="Ex. 5 végétariens, 2 sans gluten, 1 allergie aux fruits à coque…"></textarea></div></div>
             <h3 class="group-title">Contact / Informations</h3>
             <div class="grid2">
               <div class="field"><label for="rendu">Quand souhaitez-vous recevoir notre proposition ? <span class="opt">(facultatif)</span></label><input class="input" type="date" id="rendu" name="rendu" data-future><span class="error-msg"></span></div>
@@ -101,7 +106,7 @@
               <div class="field"><label for="societe">Société <span class="opt">(facultatif)</span></label><input class="input" id="societe" name="societe" autocomplete="organization"><span class="error-msg"></span></div>
               <div class="field"><label for="poste">Poste <span class="opt">(facultatif)</span></label><input class="input" id="poste" name="poste" autocomplete="organization-title"><span class="error-msg"></span></div>
             </div>
-            <div class="field"><div class="textarea-box"><label class="lbl" for="message">Questions et commentaires <span class="opt">(facultatif)</span></label><textarea id="message" name="message" maxlength="1000" placeholder="Ambiance, thème, régimes alimentaires…"></textarea></div><span class="error-msg"></span></div>
+            <div class="field"><div class="textarea-box"><label class="lbl" for="message">Questions et commentaires <span class="opt">(facultatif)</span></label><textarea id="message" name="message" maxlength="1000" placeholder="Ambiance, thème, boissons souhaitées, contraintes du lieu (cuisine, accès, horaires de montage)…"></textarea></div><span class="error-msg"></span></div>
             <div class="field" data-label="Consentement" data-msg="Votre accord est nécessaire pour que l'on vous recontacte."><label class="check" style="color:var(--ink)"><input type="checkbox" name="rgpd" id="rgpd" required> J'accepte que Reussette utilise ces informations pour répondre à ma demande. <a href="mentions-legales.html">En savoir plus</a></label><span class="error-msg"></span></div>
             <div class="submit-row"><button class="btn-pink" type="submit">Envoyer</button></div>
             <p style="text-align:center;font-size:12.5px;color:var(--muted);margin:0">Démo : aucune donnée n'est envoyée.</p>
@@ -109,7 +114,9 @@
           <div class="confirm" id="devis-ok" hidden tabindex="-1">
             <div class="tick" aria-hidden="true">✓</div>
             <h2>Merci <span id="ok-name"></span>, votre demande est bien envoyée !</h2>
-            <p>Notre équipe revient vers vous sous 48h ouvrées avec une première proposition.</p>
+            <p>Un e-mail récapitulatif vient de vous être envoyé. Votre interlocutrice vous rappelle sous 48 h ouvrées pour affiner le menu, puis vous adresse un devis gratuit et sans engagement.</p>
+            <p class="demo-mails"><a class="btn-yellow" href="email-devis.html" target="_blank" rel="noopener">E-mail reçu par le client</a> <a class="btn-yellow" href="email-equipe.html" target="_blank" rel="noopener">E-mail reçu par l'équipe</a></p>
+            <p style="font-size:12.5px;color:var(--muted)">Démo : les deux e-mails reprennent vos réponses.</p>
             <p><a class="link-arrow" href="realisations.html">En attendant, découvrir nos réalisations</a></p>
           </div>
         </div>
