@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site actuel vs refonte : les bonnes pratiques UX · Reussette</title>
+  <meta name="description" content="Comparaison entre le site actuel reussette.com et la refonte UX de Tristan Wenglarz : parcours, réalisations, contact, plaquette.">
+  <meta property="og:title" content="Site actuel vs refonte : les bonnes pratiques UX · Reussette">
+  <meta property="og:description" content="Comparaison entre le site actuel reussette.com et la refonte UX de Tristan Wenglarz : parcours, réalisations, contact, plaquette.">
+  <meta property="og:image" content="assets/img/hero-home.webp">
+  <meta name="theme-color" content="#1D1E1B">
+  <link rel="icon" href="assets/img/badge.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="demo-bar" role="note">Site de démonstration · refonte UX par Tristan Wenglarz · <a href="bonnes-pratiques.html">voir les bonnes pratiques appliquées</a></div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Reussette, accueil"><img src="assets/img/logo-pink.png" alt="Reussette"></a>
+      <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul><li><a href="offres.html">Nos Offres</a></li><li><a href="realisations.html">Nos Réalisations</a></li><li><a href="equipe.html">Les Reuss'</a></li></ul>
+        <a class="nav-dl" href="assets/reussette-plaquette.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Plaquette PDF</a>
+        <a class="btn-contact" href="contact.html">Nous contacter</a>
+        <span class="lang" title="Site disponible en français">FR</span>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1">
+
+    <section class="banner">
+      <img src="assets/img/hero-home.webp" alt="">
+      <div class="wrap"><p class="crumb">/ Étude de cas · Tristan Wenglarz</p><h1>Site actuel vs refonte</h1></div>
+    </section>
+
+    <section class="section" style="padding-bottom:0">
+      <div class="wrap" style="max-width:1160px">
+        <p class="text-sm" style="font-size:17px;max-width:800px">Cette page compare le site actuel <a href="https://www.reussette.com/" target="_blank" rel="noopener">reussette.com</a> (captures du 1<sup>er</sup> décembre 2026) avec ma refonte : maquette Figma, puis intégration. Chaque point part de ce que les entretiens utilisateurs ont fait remonter.</p>
+
+        <h2 class="title-ruled after" style="margin-top:44px">Ce que disent les entretiens</h2>
+        <div class="insights">
+          <div><b>1</b><h3>Un parcours plus clair</h3><p>Comprendre tout de suite ce que fait Reussette et trouver le bon chemin : événement, catering ou collaboration.</p></div>
+          <div><b>2</b><h3>Des réalisations concrètes</h3><p>Voir ce que Reussette a fait, pour qui, et comment : pas seulement de belles photos.</p></div>
+          <div><b>3</b><h3>Contact et plaquette en accès direct</h3><p>Joindre l'équipe vite, et télécharger la plaquette : les anciens clients préfèrent l'imprimer.</p></div>
+        </div>
+
+        <h2 class="title-ruled after" style="margin-top:56px">En un coup d'œil</h2>
+        <div class="table-wrap"><table class="cmp">
+          <thead><tr><th scope="col">Critère</th><th scope="col">Site actuel</th><th scope="col">Refonte</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Liens ou boutons dans le contenu de l'accueil</th><td class="ko">0</td><td class="ok">Profils, offres, projets, contact, plaquette</td></tr>
+            <tr><th scope="row">Page dédiée au catering</th><td class="ko">Non</td><td class="ok">Oui, avec devis pré-rempli</td></tr>
+            <tr><th scope="row">Parcours prestataire / chef·fe</th><td class="ko">Aucun</td><td class="ok">1 clic depuis l'accueil</td></tr>
+            <tr><th scope="row">Projet : client, besoin, réponse</th><td class="ko">Nom et date seulement</td><td class="ok">Fiche, brief, moyens, témoignage</td></tr>
+            <tr><th scope="row">Contact depuis n'importe quelle page</th><td class="ko">Icône enveloppe sans libellé</td><td class="ok">Bouton dans l'en-tête + barre mobile</td></tr>
+            <tr><th scope="row">Numéro de téléphone</th><td class="ko">Absent</td><td class="ok">Barre mobile, contact, pied de page, plaquette</td></tr>
+            <tr><th scope="row">Plaquette d'offres</th><td class="ko">Absente</td><td class="ok">PDF A4 à imprimer, 1 clic depuis chaque page</td></tr>
+            <tr><th scope="row">Récapitulatif après une demande de devis</th><td class="ko">Aucun délai ni récapitulatif annoncé</td><td class="ok">E-mail brandé : récapitulatif, étapes, interlocutrice</td></tr>
+            <tr><th scope="row">Avis clients</th><td class="ko">Aucun</td><td class="ok">Formulaire anonyme + témoignages</td></tr>
+          </tbody>
+        </table></div>
+
+        <div class="compare" style="margin-top:28px">
+          <div class="live"><h3>Ce que le site actuel fait bien, et que je garde</h3><ul><li>Une direction photo forte et un portfolio très fourni.</li><li>Un site léger : photos WebP, chargement différé.</li><li>Des textes alternatifs descriptifs, une version anglaise.</li></ul></div>
+          <div class="after"><h3>Mon parti pris</h3><ul><li>Garder l'identité Reussette : logo, rose, crème, typographies affirmées.</li><li>Mettre l'image au service d'un parcours : chaque page répond à « et maintenant, je fais quoi ? ».</li></ul></div>
+        </div>
+        <nav class="bp-toc" aria-label="Sommaire" style="margin-top:36px"><a href="#accueil">Une page d&#x27;accueil qui mène quelque part</a><a href="#parcours">Un parcours pour chaque profil</a><a href="#realisations">Montrer concrètement ce que Reussette a fait</a><a href="#contact">Un contact accessible en un geste</a><a href="#plaquette">Plaquette imprimable</a><a href="#email">E-mail de confirmation</a><a href="#textes">Textes métier</a><a href="#avis">Avis clients</a><a href="#ajustements">Ajustements de la maquette</a><a href="#socle">Accessibilité &amp; performance</a></nav>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="wrap" style="max-width:1160px">
+        
+        <article class="bp-item" id="accueil">
+          <p class="need">Besoin : Parcours</p>
+          <h2><span>01</span>Une page d&#x27;accueil qui mène quelque part</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><figure class="shot"><img src="assets/img/actuel-accueil.webp" alt="Accueil de reussette.com : carrousel plein écran, logo au centre, aucun bouton" loading="lazy"><figcaption>reussette.com · accueil</figcaption></figure><ul><li>Un carrousel de 7 photos et <b>86 caractères de texte</b> au total : impossible de savoir en 5 secondes ce que fait Reussette.</li><li><b>Aucun bouton, aucun lien dans le contenu</b> : la page ne mène nulle part. Pour avancer, il faut deviner le menu.</li><li>Le mot « catering » n'apparaît pas ; l'offre traiteur est invisible.</li><li>Le contact n'est qu'une icône enveloppe, sans libellé visible.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><figure class="shot"><img src="assets/img/maquette-home.webp" alt="Page d&#x27;accueil de la refonte : héro, onglet avis, Qui sommes-nous, cartes roses" loading="lazy"><figcaption>Refonte · maquette Tristan Wenglarz</figcaption></figure><ul><li>Une phrase de héro qui dit tout : <i>catering, dîners privés et événements culinaires sur-mesure à Paris</i>.</li><li>Juste sous le héro, un bloc <b>« Vous êtes ? »</b> avec 3 entrées : marque ou agence (événementiel), entreprise (catering), traiteur ou chef·fe (collaborer).</li><li>Les <b>dernières réalisations</b> avec le nom du client (Nike, Festival DRP, Courrèges, Maison Margiela), puis les logos clients.</li><li>Un appel à l'action en fin de page (« Let's go ma Reuss' ») avec téléphone et plaquette.</li></ul></div>
+          </div>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul><li><b>Proposition de valeur en 5 secondes</b> : le visiteur sait où il est et ce qu'il peut y faire.</li><li><b>Loi de Hick</b> : 3 choix clairs plutôt qu'un menu à deviner.</li><li><b>Reconnaissance plutôt que rappel</b> (Nielsen) : chaque lien dit où il mène.</li></ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="index.html">Voir l'accueil de la refonte</a></p>
+        </article>
+        <article class="bp-item" id="parcours">
+          <p class="need">Besoin : Parcours</p>
+          <h2><span>02</span>Un parcours pour chaque profil : client événementiel, client catering, prestataire</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><figure class="shot"><img src="assets/img/actuel-apropos.webp" alt="Page À propos de reussette.com : texte de présentation et liste de 15 savoir-faire en majuscules" loading="lazy"><figcaption>reussette.com · À propos</figcaption></figure><ul><li>Aucune page « offres » : les 15 savoir-faire tiennent sur <b>une seule ligne en capitales</b> (« F&amp;B • CRÉATION DE CONCEPT • DÎNERS PRIVÉS… »).</li><li>Rien ne distingue un besoin de catering d'un événement de marque : même texte, même formulaire pour tous.</li><li><b>Aucun accès pour les traiteurs et chef·fes</b> qui voudraient travailler avec Reussette, alors que le modèle repose sur eux.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><figure class="shot"><img src="assets/img/maquette-offres.webp" alt="Écran Nos offres de la refonte : choix Client ou Partenaire en écran partagé" loading="lazy"><figcaption>Refonte · maquette Tristan Wenglarz</figcaption></figure><ul><li><b>Nos offres</b> : un écran partagé « Je suis Client / Partenaire ». Client ouvre <i>Pour du Catering</i> et <i>Pour de l'événementiel</i> ; Partenaire ouvre <i>Je souhaite collaborer</i>.</li><li>Chaque offre a sa page : « On s'organise comment ? », les moyens mobilisés, des photos de la prestation, et un devis <b>pré-rempli</b> avec la bonne offre.</li><li>Les prestataires arrivent sur la page Les Reuss', voient les chef·fes partenaires et candidatent en 6 champs.</li></ul></div>
+          </div>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul><li><b>Segmentation par intention</b> : on part du besoin du visiteur, pas de l'organigramme de l'agence.</li><li><b>Divulgation progressive</b> : on choisit d'abord un profil, puis le détail apparaît.</li><li>Choix accessibles au clic, au toucher et au clavier (boutons <code>aria-expanded</code>), pas seulement au survol.</li></ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="offres.html">Tester l'écran Nos offres</a></p>
+        </article>
+        <article class="bp-item" id="realisations">
+          <p class="need">Besoin : Réalisations concrètes</p>
+          <h2><span>03</span>Montrer concrètement ce que Reussette a fait</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><figure class="shot"><img src="assets/img/actuel-projets.webp" alt="Page Projets de reussette.com : grille de photos sans légende" loading="lazy"><figcaption>reussette.com · Projets</figcaption></figure><figure class="shot"><img src="assets/img/actuel-projet.webp" alt="Page projet Margiela sur reussette.com : diaporama plein écran, seuls le nom, l&#x27;intitulé et la date" loading="lazy"><figcaption>reussette.com · page projet</figcaption></figure><ul><li>Une grille d'environ <b>105 photos sans légende</b> : le nom du projet n'apparaît qu'au survol, donc jamais sur mobile.</li><li>Pas de filtre : catering, dîners et événements sont mélangés.</li><li>La page projet n'a <b>aucun texte</b> : un nom, un intitulé, une date, un diaporama. On ne sait ni le besoin, ni ce que Reussette a fait.</li><li>Aucun bouton vers le contact en fin de projet : l'intérêt retombe.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><figure class="shot"><img src="assets/img/maquette-realisations.webp" alt="Page Réalisations de la refonte : trois vignettes et grand panneau" loading="lazy"><figcaption>Refonte · maquette Tristan Wenglarz</figcaption></figure><ul><li>3 portes d'entrée : <b>Catering, Dîners privés, Événements</b>. Le survol montre la promesse, le clic mène à la liste des projets.</li><li>Chaque projet a une <b>fiche « en bref »</b> (client, format, offre), puis le brief, les moyens mobilisés, ce que Reussette a fait et un témoignage.</li><li>En fin de projet : <b>« Un projet similaire ? Demander un devis »</b> et la plaquette à télécharger.</li><li>Les dernières réalisations sont aussi visibles dès l'accueil.</li></ul></div>
+          </div>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul><li><b>Preuve sociale</b> : noms de clients, témoignages, logos.</li><li><b>Storytelling problème → solution</b> : le brief, puis la réponse.</li><li>Jamais de cul-de-sac : chaque page se termine par une action.</li></ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="projet-nike.html">Voir une page projet</a></p>
+        </article>
+        <article class="bp-item" id="contact">
+          <p class="need">Besoin : Contact rapide</p>
+          <h2><span>04</span>Un contact accessible en un geste</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><figure class="shot"><img src="assets/img/actuel-contact.webp" alt="Formulaire de contact de reussette.com : trois champs et un bouton flèche" loading="lazy"><figcaption>reussette.com · contact (bas de la page À propos)</figcaption></figure><ul><li>Le formulaire est <b>en bas de la page À propos</b> : depuis l'accueil, il faut l'icône enveloppe ou un défilement.</li><li><b>Aucun numéro de téléphone</b> sur le site.</li><li>3 champs (nom, e-mail, message) : rien pour qualifier la demande (date, invités, budget, lieu), donc des allers-retours par e-mail.</li><li>Le texte d'exemple sert de seul libellé et disparaît à la saisie ; le bouton « → » ne réagit pas à la touche Entrée.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><figure class="shot"><img src="assets/img/maquette-contact.webp" alt="Page Contact de la refonte : interlocutrices, formulaire de devis et encart avis" loading="lazy"><figcaption>Refonte · maquette Tristan Wenglarz</figcaption></figure><ul><li>« Nous contacter » est <b>toujours visible</b> dans l'en-tête ; sur mobile, une <b>barre fixe Appeler · Devis · Plaquette</b> en bas de l'écran.</li><li>Page Contact : les 2 interlocutrices avec photo, téléphone cliquable, e-mail, adresse et horaires.</li><li>Un formulaire de devis en 3 blocs (événement, organisation, coordonnées), libellés permanents, champs facultatifs signalés, budget en fourchettes.</li><li>Une confirmation qui dit quand on sera rappelé (48h ouvrées).</li></ul></div>
+          </div>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul><li><b>Loi de Fitts</b> : la cible la plus utile est grande et toujours à portée du pouce.</li><li><b>Formulaire qualifiant</b> : une bonne question aujourd'hui évite trois e-mails demain.</li><li>Libellés visibles, erreurs expliquées, récapitulatif cliquable (RGAA).</li></ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="contact.html">Tester le formulaire de devis</a></p>
+        </article>
+
+        <article class="bp-item" id="plaquette">
+          <p class="need">Besoin : Contact rapide</p>
+          <h2><span>05</span>Une plaquette à imprimer, sans formulaire</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><ul><li><b>Aucune plaquette</b> ni PDF sur le site.</li><li>Pour la recevoir, il faut écrire et attendre une réponse.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><ul><li>Une plaquette <b>A4 de 4 pages</b> (2021 Ko) : couverture avec l'interlocutrice, méthode en 4 étapes, offres catering et événementiel, références et contacts.</li><li>Téléchargeable <b>en 1 clic, sans laisser son e-mail</b> : en-tête, barre mobile, pages offre, fin de projet, contact, pied de page.</li><li>Les liens indiquent le format (« PDF, 4 pages, à imprimer ») : pas de surprise.</li></ul></div>
+          </div>
+          <figure class="shot" style="margin-top:22px"><img src="assets/img/plaquette-apercu.webp" alt="Les 4 pages de la plaquette Reussette côte à côte" loading="lazy"><figcaption>La plaquette générée pour la refonte</figcaption></figure>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul><li>Respecter l'usage réel : les anciens clients impriment, on leur donne un format pensé pour le papier.</li><li>Pas de barrière (formulaire obligatoire) devant une information commerciale de base.</li><li>Format et poids annoncés avant le téléchargement.</li></ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="assets/reussette-plaquette.pdf" download>Télécharger la plaquette</a></p>
+        </article>
+
+        <article class="bp-item" id="email">
+          <p class="need">Besoin : Contact rapide</p>
+          <h2><span>06</span>Un e-mail de confirmation qui rassure</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><ul><li>Avant l'envoi, rien n'annonce de délai de réponse ni de récapitulatif.</li><li>Le formulaire ne recueille que nom, e-mail et message : il n'y a rien à récapituler.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><ul><li>Dès l'envoi, le client reçoit un <b>e-mail aux couleurs de Reussette</b> avec un numéro de demande.</li><li>Il récapitule la demande (prestation, format, date, convives, budget HT, lieu, allergies) : une erreur se corrige en répondant à l'e-mail.</li><li>Il annonce les <b>3 prochaines étapes</b>, le délai (48 h ouvrées) et le nom, le téléphone et l'e-mail de l'interlocutrice.</li><li>Deux actions : télécharger la plaquette, voir les réalisations.</li></ul></div>
+          </div>
+          <div class="email-demo">
+            <iframe src="email-devis.html" title="Aperçu de l'e-mail de confirmation de devis" loading="lazy"></iframe>
+          </div>
+          <div class="bp-why"><b>Les bonnes pratiques appliquées</b><ul>
+            <li><b>Objet explicite et texte d'aperçu</b> : on comprend le message depuis la boîte de réception.</li>
+            <li><b>Mise en page en tableaux, 600 px, styles en ligne</b> : compatible Gmail, Outlook et Apple Mail ; empilement des colonnes sur mobile.</li>
+            <li><b>Lisible sans images</b> : textes alternatifs, couleurs de fond sur les cellules, polices système.</li>
+            <li><b>RGPD</b> : finalité, durée de conservation et lien pour gérer ses données dans le pied de l'e-mail.</li>
+            <li>Remplissez le <a href="contact.html">formulaire de devis</a> : l'aperçu reprend vos réponses.</li>
+          </ul></div>
+          <p style="margin-top:16px"><a class="link-arrow" href="email-devis.html" target="_blank" rel="noopener">Ouvrir l'e-mail en grand</a></p>
+        </article>
+
+        <article class="bp-item" id="avis">
+          <p class="need">Besoin : Réalisations concrètes</p>
+          <h2><span>07</span>Donner la parole aux clients</h2>
+          <div class="vs">
+            <div class="vs__col vs__now"><h3>Site actuel</h3><ul><li>Aucun témoignage, aucun moyen de laisser un avis.</li></ul></div>
+            <div class="vs__col vs__new"><h3>Refonte</h3><figure class="shot"><img src="assets/img/maquette-avis.webp" alt="Formulaire d&#x27;avis de la refonte : notes par étoiles et commentaires" loading="lazy"><figcaption>Refonte · maquette Tristan Wenglarz</figcaption></figure><ul><li>Un onglet « Je donne mon avis » sur l'accueil et la page Contact.</li><li>Un formulaire anonyme en 2 étapes : notes par critère, puis participation facultative au tirage au sort.</li><li>Les témoignages sont publiés sur les pages projet.</li></ul></div>
+          </div>
+          <p style="margin-top:16px"><a class="link-arrow" href="avis.html">Tester le formulaire d'avis</a></p>
+        </article>
+
+        <article class="bp-item" id="textes">
+          <h2><span>08</span>Des textes au vocabulaire du métier</h2>
+          <p class="text-sm">Un acheteur de traiteur compare des devis : il cherche des formats, des quantités et des conditions, pas des superlatifs. J'ai relu tous les textes dans ce sens.</p>
+          <div class="compare" style="margin-top:18px">
+            <div class="before"><h3>Avant</h3><ul><li>« Nous sélectionnons soigneusement des ingrédients de première qualité… »</li><li>« Projets où Reussette a aidé à définir l'offre, concevoir une identité, savoir quels canaux utiliser… » (vocabulaire d'agence marketing)</li><li>Formulaire : « Type d'événement », « Budget estimé » global, « Nombre de participants »</li></ul></div>
+            <div class="after"><h3>Après</h3><ul><li>Les formats du marché : cocktail dînatoire, finger food, buffet, repas assis, plateaux repas, pause café, show cooking.</li><li>Le niveau de prestation : livraison seule, avec personnel (maîtres d'hôtel, serveurs) ou clé en main.</li><li>Budget <b>par personne HT</b>, hors boissons, personnel et location : la base de comparaison des devis traiteur.</li><li>Les 14 allergènes réglementaires (règlement INCO), les régimes (végétarien, vegan, sans gluten, halal sur demande), le délai de commande, le devis gratuit et sans engagement.</li></ul></div>
+          </div>
+        </article>
+
+        <article class="bp-item" id="ajustements">
+          <h2><span>09</span>Ajustements de ma maquette à l'intégration</h2>
+          <p class="text-sm">En codant, j'ai testé chaque écran au clavier et sur mobile, et j'ai corrigé ce qui ne tenait pas :</p>
+          <ul class="ticks" style="margin-top:14px">
+            <li><b>Survol seul</b> (Nos offres, Réalisations) : inaccessible au toucher et au clavier. Les panneaux sont devenus de vrais boutons et liens.</li>
+            <li><b>Avis « anonyme » avec ID d'événement obligatoire</b> : contradiction. L'ID est devenu facultatif.</li>
+            <li><b>Libellés du devis ambigus</b> (« Date de rendu », « Lieu Oui / Non ») : reformulés en questions.</li>
+            <li><b>Texte crème sur photos claires</b> : un voile sombre garantit un contraste d'au moins 4,5:1.</li>
+            <li><b>« Partenaire » sans destination</b> : il mène au formulaire de collaboration.</li>
+            <li>Ajouts issus des entretiens : bloc « Vous êtes ? », fiches projet, plaquette PDF, barre de contact mobile.</li>
+          </ul>
+          <div class="demo"><b>Démonstration : message d'erreur utile</b>
+            <form class="form" data-validate onsubmit="return false" style="max-width:420px">
+              <div class="field"><label for="demo-email">E-mail</label><input class="input" type="email" id="demo-email"><span class="error-msg"></span></div>
+              <button class="btn-pink" type="button" id="demo-err">Simuler une erreur</button>
+            </form>
+          </div>
+        </article>
+
+        <article class="bp-item" id="socle">
+          <h2><span>10</span>Accessibilité, mobile et performance</h2>
+          <div class="kpis">
+            <div class="kpi"><b>4185 Ko</b><span>pour toutes les photos du site (WebP, chargement différé)</span></div>
+            <div class="kpi"><b>11 Ko</b><span>de JavaScript maison, aucune librairie</span></div>
+            <div class="kpi"><b>41 Ko</b><span>de CSS, sans framework</span></div>
+            <div class="kpi"><b>1</b><span>titre H1 et une description par page</span></div>
+          </div>
+          <ul class="ticks" style="margin-top:22px">
+            <li>Lien « Aller au contenu », focus visible, page courante signalée dans le menu.</li>
+            <li>Accordéons natifs, étoiles de notation en boutons radio, erreurs reliées aux champs.</li>
+            <li>Zones tactiles d'au moins 44 px, claviers adaptés (téléphone, e-mail, nombre).</li>
+            <li>Anciennes adresses redirigées, page 404 qui ramène à l'accueil.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+  <section class="footer-cta" aria-label="Nous confier un projet">
+    <div class="wrap">
+      <img src="assets/img/logo-pink.png" alt="Reussette, les indépendants de la table" loading="lazy">
+      <div class="cta-col">
+        <a class="cta-box" href="contact.html"><b>Vous souhaitez nous confier un projet ?</b><span>Let's go ma Reuss'</span></a>
+        <p class="cta-alt"><a href="tel:0123456789">01 23 45 67 89</a> · <a href="assets/reussette-plaquette.pdf" download>Télécharger la plaquette (PDF, à imprimer)</a></p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-bar wrap">
+      <blockquote>« La Cuisine, c'est l'envers du décor, là où s'activent les hommes et femmes pour le plaisir des autres… » - Bernard Loiseau</blockquote>
+      <hr>
+      <div class="footer-links">
+        <a href="mentions-legales.html">Politique de confidentialité</a>
+        <nav aria-label="Liens de pied de page"><a href="contact.html">Prendre contact avec nous</a><a class="ig" href="https://www.instagram.com/" target="_blank" rel="noopener">Nous suivre <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="visually-hidden">sur Instagram (nouvel onglet)</span></a></nav>
+        <a href="mentions-legales.html#cgu">Conditions d'utilisation du site</a>
+      </div>
+    </div>
+  </footer>
+  <nav class="quickbar" aria-label="Accès rapide">
+    <a href="tel:0123456789"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z"/></svg>Appeler</a>
+    <a href="contact.html#devis-t"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg>Devis</a>
+    <a href="assets/reussette-plaquette.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Plaquette</a>
+  </nav>
+  <button class="to-top" type="button" aria-label="Revenir en haut de la page">↑</button>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

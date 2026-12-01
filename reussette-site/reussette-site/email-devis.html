@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Aperçu · E-mail de confirmation de devis · Reussette</title>
+  <link rel="icon" href="assets/img/badge.png">
+  <style>
+    /* Styles de la page d'aperçu (hors e-mail) */
+    body { margin: 0; background: #E9E6E1; font-family: Arial, Helvetica, sans-serif; }
+    .preview-bar { position: sticky; top: 0; z-index: 2; background: #1D1E1B; color: #fff; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; font-size: 13px; }
+    .preview-bar b { color: #F7EFAE; }
+    .preview-bar .grow { flex: 1 1 260px; }
+    .preview-bar button, .preview-bar a { background: #F0D1DB; color: #1D1E1B; border: 0; padding: 7px 12px; font: 700 12px Arial; text-transform: uppercase; cursor: pointer; text-decoration: none; }
+    .preview-bar button[aria-pressed="true"] { background: #F7EFAE; }
+    .inbox { max-width: 680px; margin: 24px auto 8px; padding: 0 12px; font-size: 13px; color: #444; }
+    .inbox p { margin: 2px 0; }
+    .frame { margin: 0 auto 60px; transition: max-width .35s; max-width: 680px; }
+    .frame.mobile { max-width: 380px; }
+    /* Styles « e-mail » : média query supportée par la plupart des clients */
+    @media only screen and (max-width: 620px) { .col { display: block !important; width: 100% !important; } .px { padding-left: 22px !important; padding-right: 22px !important; } .h1 { font-size: 24px !important; } }
+    .frame.mobile .col { display: block !important; width: 100% !important; }
+    .frame.mobile .px { padding-left: 22px !important; padding-right: 22px !important; }
+    .frame.mobile .h1 { font-size: 24px !important; }
+  </style>
+</head>
+<body>
+  <div class="preview-bar" role="region" aria-label="Barre d'aperçu (hors e-mail)">
+    <span class="grow"><b>Aperçu démo</b> · e-mail envoyé automatiquement au client après une demande de devis</span>
+    <button type="button" id="v-desk" aria-pressed="true">Ordinateur</button>
+    <button type="button" id="v-mob" aria-pressed="false">Mobile</button>
+    <a href="contact.html">Revenir au site</a>
+  </div>
+  <div class="inbox">
+    <p><b>De :</b> Reussette &lt;devis@reussette.example&gt;</p>
+    <p><b>Objet :</b> Votre demande de devis <span data-f="ref">DEV-2026-4821</span> est bien reçue</p>
+    <p><b>Texte d'aperçu :</b> <span data-f="preheader"></span></p>
+  </div>
+
+  <div class="frame" id="frame">
+  <!-- ===================== DÉBUT DE L'E-MAIL ===================== -->
+  <div style="display:none;max-height:0;overflow:hidden;" data-f="preheader">Réponse sous 48 h ouvrées. Récapitulatif de votre demande et prochaines étapes.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#E9E6E1;">
+    <tr><td align="center" style="padding:0 12px;">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;">
+        <!-- En-tête -->
+        <tr><td style="background:#1D1E1B;padding:26px 36px;" class="px">
+          <img src="assets/img/logo-pink.png" width="150" alt="Reussette, les indépendants de la table" style="display:block;width:150px;height:auto;border:0;">
+        </td></tr>
+        <!-- Titre -->
+        <tr><td style="background:#F0D1DB;padding:34px 36px 30px;" class="px">
+          <p style="margin:0 0 8px;font:700 12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#26345F;">Demande de devis <span data-f="ref">DEV-2026-4821</span></p>
+          <h1 class="h1" style="margin:0;font:700 28px/1.2 Arial,sans-serif;color:#1D1E1B;">Merci <span data-f="prenom">Léa</span>, votre demande est bien reçue&nbsp;!</h1>
+          <p style="margin:14px 0 0;font:15px/1.6 Arial,sans-serif;color:#1D1E1B;">Votre interlocutrice vous rappelle <b>sous 48&nbsp;h ouvrées</b> pour affiner le menu avec vous. Vous recevrez ensuite un devis détaillé, gratuit et sans engagement.</p>
+        </td></tr>
+        <!-- Récapitulatif -->
+        <tr><td style="padding:30px 36px 8px;" class="px">
+          <h2 style="margin:0 0 14px;font:700 16px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#1D1E1B;border-bottom:2px solid #1D1E1B;padding-bottom:8px;">Récapitulatif de votre demande</h2>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font:14px/1.5 Arial,sans-serif;color:#1D1E1B;">
+            <tr><td style="padding:7px 0;color:#6B6B6B;width:44%;">Prestation</td><td style="padding:7px 0;font-weight:700;" data-f="type">Événement de marque / soirée</td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Format de service</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;" data-f="format">Cocktail dînatoire / finger food</td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Niveau de service</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;" data-f="service">Livraison + personnel de service</td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Date et moment</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;"><span data-f="date">jeudi 12 mars 2027</span> · <span data-f="horaires">Cocktail / soirée</span></td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Nombre de convives</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;" data-f="participants">80 convives</td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Budget par personne</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;" data-f="budget">50 – 90 € HT</td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Lieu</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;" data-f="lieuTxt">Paris 3e</td></tr>
+            <tr><td style="padding:7px 0;color:#6B6B6B;border-top:1px solid #EEE;">Régimes et allergies</td><td style="padding:7px 0;font-weight:700;border-top:1px solid #EEE;" data-f="regimes">8 végétariens, 1 allergie aux fruits à coque</td></tr>
+          </table>
+          <p style="margin:12px 0 0;font:12.5px/1.5 Arial,sans-serif;color:#6B6B6B;">Une information à corriger ? Répondez simplement à cet e-mail.</p>
+        </td></tr>
+        <!-- Prochaines étapes -->
+        <tr><td style="padding:26px 36px 6px;" class="px">
+          <h2 style="margin:0 0 16px;font:700 16px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#1D1E1B;border-bottom:2px solid #1D1E1B;padding-bottom:8px;">Et maintenant&nbsp;?</h2>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font:14px/1.5 Arial,sans-serif;color:#1D1E1B;">
+            <tr><td width="44" valign="top" style="padding:0 0 14px;"><div style="width:30px;height:30px;line-height:30px;text-align:center;background:#1D1E1B;color:#F7EFAE;font-weight:700;">1</div></td><td valign="top" style="padding:4px 0 14px;"><b>Sous 48 h ouvrées</b> : appel de votre interlocutrice pour préciser vos envies, le lieu et les contraintes techniques.</td></tr>
+            <tr><td width="44" valign="top" style="padding:0 0 14px;"><div style="width:30px;height:30px;line-height:30px;text-align:center;background:#1D1E1B;color:#F7EFAE;font-weight:700;">2</div></td><td valign="top" style="padding:4px 0 14px;"><b>Votre devis détaillé</b> : menu, nombre de pièces par personne, personnel, boissons et matériel, avec les allergènes de chaque plat.</td></tr>
+            <tr><td width="44" valign="top" style="padding:0 0 14px;"><div style="width:30px;height:30px;line-height:30px;text-align:center;background:#1D1E1B;color:#F7EFAE;font-weight:700;">3</div></td><td valign="top" style="padding:4px 0 14px;"><b>Validation</b> : dégustation possible, confirmation du nombre de convives, puis on s'occupe de tout.</td></tr>
+          </table>
+        </td></tr>
+        <!-- Interlocutrice -->
+        <tr><td style="padding:10px 36px 26px;" class="px">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FAF4C0;">
+            <tr>
+              <td class="col" width="96" valign="middle" style="padding:18px 0 18px 18px;"><img src="assets/img/team-camille.webp" width="72" height="72" alt="Camille Laurent" style="display:block;width:72px;height:72px;object-fit:cover;border:0;"></td>
+              <td class="col" valign="middle" style="padding:18px;font:14px/1.6 Arial,sans-serif;color:#1D1E1B;">
+                <b style="font-size:15px;">Camille Laurent</b> · votre interlocutrice<br>
+                <a href="tel:+33123456789" style="color:#1D1E1B;">01 23 45 67 89</a> · <a href="mailto:bonjour@reussette.example" style="color:#1D1E1B;">bonjour@reussette.example</a><br>
+                <span style="color:#6B6B6B;font-size:13px;">Du lundi au vendredi, 9 h – 19 h</span>
+              </td>
+            </tr>
+          </table>
+        </td></tr>
+        <!-- Boutons -->
+        <tr><td align="center" style="padding:0 36px 34px;" class="px">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td style="background:#F0D1DB;padding:0;"><a href="assets/reussette-plaquette.pdf" style="display:inline-block;padding:13px 22px;font:700 13px Arial,sans-serif;text-transform:uppercase;color:#1D1E1B;text-decoration:none;">Télécharger la plaquette</a></td>
+            <td width="12"></td>
+            <td style="border:2px solid #1D1E1B;padding:0;"><a href="realisations.html" style="display:inline-block;padding:11px 20px;font:700 13px Arial,sans-serif;text-transform:uppercase;color:#1D1E1B;text-decoration:none;">Nos réalisations</a></td>
+          </tr></table>
+        </td></tr>
+        <!-- Pied -->
+        <tr><td style="background:#1D1E1B;padding:26px 36px;font:12px/1.6 Arial,sans-serif;color:#CFCFCF;" class="px">
+          <p style="margin:0 0 8px;color:#F7EFAE;font-weight:700;letter-spacing:1px;text-transform:uppercase;">Reussette · Les indépendants de la table</p>
+          <p style="margin:0 0 8px;">52 rue du Vertbois, 75003 Paris · <a href="https://www.instagram.com/" style="color:#F0D1DB;">Instagram</a></p>
+          <p style="margin:0;">Vous recevez cet e-mail car vous avez demandé un devis sur notre site. Vos données servent uniquement à traiter votre demande et sont conservées 3 ans maximum. <a href="mentions-legales.html" style="color:#F0D1DB;">Gérer ou supprimer mes données</a>.</p>
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+  <!-- ===================== FIN DE L'E-MAIL ===================== -->
+  </div>
+
+  <script>
+    // Démo : remplit l'e-mail avec la dernière demande envoyée depuis le formulaire (sinon, données d'exemple)
+    (function () {
+      var d = {}; try { d = JSON.parse(sessionStorage.getItem("devis") || "{}"); } catch (e) {}
+      if (d.date) { var dt = new Date(d.date + "T12:00"); d.date = dt.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+      if (d.lieu) d.lieuTxt = d.lieu === "oui" ? (d.ville || "Lieu trouvé, adresse à préciser") : "À trouver avec Reussette" + (d.ville ? " (" + d.ville + ")" : "");
+      if (d.participants) d.participants = d.participants + " convives";
+      if (d.prenom !== undefined && !d.regimes) d.regimes = "Aucun précisé";
+      document.querySelectorAll("[data-f]").forEach(function (el) { var k = el.getAttribute("data-f"); if (d[k]) el.textContent = d[k]; });
+      var pre = "Réponse sous 48 h ouvrées. Récapitulatif de votre demande et prochaines étapes.";
+      document.querySelectorAll('[data-f="preheader"]').forEach(function (el) { el.textContent = pre; });
+      var f = document.getElementById("frame"), a = document.getElementById("v-desk"), b = document.getElementById("v-mob");
+      function set(m) { f.classList.toggle("mobile", m); a.setAttribute("aria-pressed", !m); b.setAttribute("aria-pressed", m); }
+      a.onclick = function () { set(false); }; b.onclick = function () { set(true); };
+    })();
+  </script>
+</body>
+</html>
