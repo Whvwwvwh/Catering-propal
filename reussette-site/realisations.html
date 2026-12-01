@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos réalisations · Reussette</title>
+  <meta name="description" content="Catering, dîners privés et événements : découvrez les réalisations de Reussette pour Nike, Courrèges, Maison Margiela et le Festival DRP.">
+  <meta property="og:title" content="Nos réalisations · Reussette">
+  <meta property="og:description" content="Catering, dîners privés et événements : découvrez les réalisations de Reussette pour Nike, Courrèges, Maison Margiela et le Festival DRP.">
+  <meta property="og:image" content="assets/img/hero-home.webp">
+  <meta name="theme-color" content="#1D1E1B">
+  <link rel="icon" href="assets/img/badge.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="demo-bar" role="note">Site de démonstration · refonte UX par Tristan Wenglarz · <a href="bonnes-pratiques.html">voir les bonnes pratiques appliquées</a></div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Reussette, accueil"><img src="assets/img/logo-pink.png" alt="Reussette"></a>
+      <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul><li><a href="offres.html">Nos Offres</a></li><li><a href="realisations.html" aria-current="page">Nos Réalisations</a></li><li><a href="equipe.html">Les Reuss'</a></li></ul>
+        <a class="nav-dl" href="assets/reussette-plaquette.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Plaquette PDF</a>
+        <a class="btn-contact" href="contact.html">Nous contacter</a>
+        <span class="lang" title="Site disponible en français">FR</span>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1">
+
+    <section class="real fullscreen" aria-labelledby="real-t">
+      <nav class="real__tiles" aria-label="Catégories de réalisations"><a class="tile" href="realisations-catering.html" data-stage="catering"><img src="assets/img/tile-catering.webp" alt=""><span>Catering</span></a><a class="tile" href="realisations-diners.html" data-stage="diners"><img src="assets/img/tile-diners.webp" alt=""><span>Dîners privés</span></a><a class="tile" href="realisations-evenements.html" data-stage="evenements"><img src="assets/img/tile-evenements.webp" alt=""><span>Événements</span></a></nav>
+      <div class="real__stage">
+        <div class="stage stage--default is-active" data-stage="default">
+          <img src="assets/img/real-default.webp" alt="Une membre de l&#x27;équipe en sweat Reussette, de dos">
+          <h1 class="stage__title" id="real-t">Découvrez nos<br>réalisations</h1>
+          <div class="hero__down"><span class="chevron"><svg viewBox="0 0 48 30" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 4l20 14L44 4M4 14l20 14 20-14"/></svg></span></div>
+        </div>
+          <div class="stage" data-stage="catering">
+            <img src="assets/img/menu-unmuted.webp" alt="" loading="lazy">
+            <div class="stage__card"><h2>Notre catering</h2><p class="sub2">Des lunch boxes créatives et personnalisées</p><p>Réunions, séminaires, tournages ou festivals : des repas équilibrés et savoureux, livrés sur votre lieu et pensés pour s&#x27;adapter aux préférences de chaque participant.</p><a class="link-arrow lg" href="realisations-catering.html">Découvrir la méthode Reussette<span class="visually-hidden"> : Catering</span></a></div>
+          </div>
+          <div class="stage" data-stage="diners">
+            <img src="assets/img/diners-table-fleurs.webp" alt="" loading="lazy">
+            <div class="stage__card"><h2>Nos dîners privés</h2><p class="sub2">Nos dîners conçus spécialement pour vous</p><p>Nous sommes fiers de proposer une expérience gastronomique unique, centrée sur vos besoins spécifiques. Que vous organisiez une réunion d&#x27;entreprise, un dîner personnel, un atelier ou tout autre événement, nos dîners privés sont soigneusement élaborés pour émerveiller et satisfaire tous vos convives.</p><a class="link-arrow lg" href="realisations-diners.html">Découvrir la méthode Reussette<span class="visually-hidden"> : Dîners privés</span></a></div>
+          </div>
+          <div class="stage" data-stage="evenements">
+            <img src="assets/img/equipe-service.webp" alt="" loading="lazy">
+            <div class="stage__card"><h2>Nos événements</h2><p class="sub2">Des expériences culinaires à la hauteur de votre marque</p><p>Lancements, soirées de marque, festivals : nous traduisons votre univers en bouchées, cocktails et scénographie, de la conceptualisation du menu jusqu&#x27;à l&#x27;exécution sur place.</p><a class="link-arrow lg" href="realisations-evenements.html">Découvrir la méthode Reussette<span class="visually-hidden"> : Événements</span></a></div>
+          </div>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="footer-bar wrap">
+      <blockquote>« La Cuisine, c'est l'envers du décor, là où s'activent les hommes et femmes pour le plaisir des autres… » - Bernard Loiseau</blockquote>
+      <hr>
+      <div class="footer-links">
+        <a href="mentions-legales.html">Politique de confidentialité</a>
+        <nav aria-label="Liens de pied de page"><a href="contact.html">Prendre contact avec nous</a><a class="ig" href="https://www.instagram.com/" target="_blank" rel="noopener">Nous suivre <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="visually-hidden">sur Instagram (nouvel onglet)</span></a></nav>
+        <a href="mentions-legales.html#cgu">Conditions d'utilisation du site</a>
+      </div>
+    </div>
+  </footer>
+  <nav class="quickbar" aria-label="Accès rapide">
+    <a href="tel:0123456789"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z"/></svg>Appeler</a>
+    <a href="contact.html#devis-t"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg>Devis</a>
+    <a href="assets/reussette-plaquette.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Plaquette</a>
+  </nav>
+  <button class="to-top" type="button" aria-label="Revenir en haut de la page">↑</button>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
